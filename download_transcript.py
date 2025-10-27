@@ -3,9 +3,21 @@
 YouTube Transcript Downloader
 Downloads and cleans YouTube video transcripts
 
+IMPORTANT: This script is a wrapper around yt-dlp (https://github.com/yt-dlp/yt-dlp)
+yt-dlp does all the actual downloading from YouTube. This script just:
+- Calls yt-dlp via subprocess
+- Cleans the downloaded VTT files
+- Converts to markdown format
+
+Credit: All downloading functionality is provided by yt-dlp
+License: This wrapper is MIT, yt-dlp is Unlicense (Public Domain)
+
 Usage:
     python download_transcript.py "https://www.youtube.com/watch?v=VIDEO_ID"
     python download_transcript.py "VIDEO_ID" --output-dir ./transcripts
+
+Requirements:
+    - yt-dlp must be installed (brew install yt-dlp or pip install yt-dlp)
 """
 
 import subprocess

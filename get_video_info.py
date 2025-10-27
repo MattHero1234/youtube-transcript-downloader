@@ -3,8 +3,17 @@
 Get YouTube Video Information
 Retrieve metadata about a YouTube video (duration, title, description, etc.)
 
+IMPORTANT: This script is a wrapper around yt-dlp (https://github.com/yt-dlp/yt-dlp)
+yt-dlp does all the actual metadata fetching from YouTube.
+
+Credit: All video information functionality is provided by yt-dlp
+License: This wrapper is MIT, yt-dlp is Unlicense (Public Domain)
+
 Usage:
     python get_video_info.py "https://www.youtube.com/watch?v=VIDEO_ID"
+
+Requirements:
+    - yt-dlp must be installed (brew install yt-dlp or pip install yt-dlp)
 """
 
 import subprocess

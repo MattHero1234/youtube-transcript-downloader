@@ -2,9 +2,25 @@
 
 A simple guide and toolkit for downloading, cleaning, and processing YouTube video transcripts using open-source tools.
 
+> **⚠️ Important Note**: This project is a **wrapper and convenience toolkit** built on top of [yt-dlp](https://github.com/yt-dlp/yt-dlp). **yt-dlp does all the heavy lifting** of actually downloading transcripts from YouTube. This repository provides Python scripts to make the process easier and add features like cleaning, formatting, and batch processing. All credit for the core functionality goes to the yt-dlp project and its contributors.
+
 ## Overview
 
 This repository provides scripts and instructions for downloading transcripts from YouTube videos and converting them into clean, readable formats (markdown, plain text, etc.). Perfect for content analysis, summarization, or creating written versions of video content.
+
+**What this project actually does:**
+- Provides convenient Python wrapper scripts around yt-dlp
+- Automates the transcript download process
+- Cleans up duplicate text in auto-generated captions
+- Converts VTT format to clean markdown
+- Adds batch processing capabilities
+
+**What yt-dlp does (the real work):**
+- Downloads transcripts from YouTube
+- Handles authentication and video access
+- Supports multiple subtitle formats
+- Gets video metadata
+- All the actual downloading and YouTube API interaction
 
 ## Table of Contents
 
@@ -14,7 +30,7 @@ This repository provides scripts and instructions for downloading transcripts fr
 - [Quick Start](#quick-start)
 - [Usage](#usage)
 - [Advanced Features](#advanced-features)
-- [Credits](#credits)
+- [Credits & Acknowledgments](#credits--acknowledgments) ⭐ **Please read this!**
 - [License](#license)
 
 ## Features
@@ -243,23 +259,61 @@ yt-dlp --list-subs "https://www.youtube.com/watch?v=VIDEO_ID"
 
 This is normal. yt-dlp will use VTT format. Our scripts convert VTT to your desired format.
 
-## Credits
+## Credits & Acknowledgments
 
-This project uses the following open-source tools:
+### Core Dependency
 
-- **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** - A youtube-dl fork with additional features and fixes
-  - License: Unlicense
-  - Used for downloading video transcripts and metadata
+This project would not exist without **[yt-dlp](https://github.com/yt-dlp/yt-dlp)**.
+
+**yt-dlp is THE tool that makes this work.** It does all the actual downloading, YouTube API interaction, subtitle extraction, and heavy lifting. This repository is simply a convenience wrapper that:
+- Makes yt-dlp easier to use for transcripts specifically
+- Adds cleaning/formatting on top of what yt-dlp provides
+- Automates common workflows
+
+**About yt-dlp:**
+- **Repository**: https://github.com/yt-dlp/yt-dlp
+- **License**: [Unlicense](https://github.com/yt-dlp/yt-dlp/blob/master/LICENSE) (Public Domain)
+- **What it does**: Downloads videos and metadata from YouTube and 1000+ other sites
+- **Maintained by**: [yt-dlp organization](https://github.com/yt-dlp) and contributors
+- **Based on**: youtube-dl (the original project)
+
+**Please support yt-dlp:**
+- ⭐ Star their repository: https://github.com/yt-dlp/yt-dlp
+- 📖 Read their documentation: https://github.com/yt-dlp/yt-dlp#readme
+- 🐛 Report issues to them (not here) if you have problems with downloading
+- 💰 Support the project: https://github.com/yt-dlp/yt-dlp#donate
+
+### What This Repository Contributes
+
+This repository **only** provides:
+- Python wrapper scripts (written by me)
+- Cleaning logic for duplicate text
+- VTT to Markdown conversion
+- Batch processing automation
+- Documentation and examples
+
+### Other Tools & Libraries Used
 
 - **[Python 3](https://www.python.org/)** - Programming language
-  - License: PSF License
+  - License: [PSF License](https://docs.python.org/3/license.html)
   - Used for text processing and automation scripts
 
-- **Standard Python Libraries:**
+- **Standard Python Libraries** (built into Python, no additional install needed):
   - `re` - Regular expressions for text cleaning
   - `os` - File system operations
   - `sys` - System-specific parameters and functions
   - `argparse` - Command-line argument parsing
+  - `subprocess` - Running yt-dlp commands
+  - `json` - JSON parsing for metadata
+
+### Standing on the Shoulders of Giants
+
+This project is an example of the beauty of open source - building on the incredible work of others:
+- yt-dlp developers spent years building robust YouTube downloading
+- Python community built the language and standard libraries
+- This project adds a thin convenience layer on top
+
+**Thank you to all open source contributors who make projects like this possible!** 🙏
 
 ## Contributing
 
