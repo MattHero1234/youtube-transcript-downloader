@@ -58,7 +58,7 @@ Or download the binary from [yt-dlp releases](https://github.com/yt-dlp/yt-dlp/r
 ### Step 2: Clone this repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/youtube-transcript-downloader.git
+git clone https://github.com/MattHero1234/youtube-transcript-downloader.git
 cd youtube-transcript-downloader
 ```
 
@@ -293,7 +293,7 @@ This tool is for personal and educational use. Please respect YouTube's Terms of
 
 ## Author
 
-Created by [Matthieu Classen](https://github.com/m-cla-trip)
+Created by [Matthieu Classen](https://github.com/MattHero1234)
 
 ---
 
