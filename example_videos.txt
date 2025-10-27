@@ -1,0 +1,12 @@
+# Example YouTube Video URLs
+# One URL per line
+# Lines starting with # are comments and will be ignored
+
+# TED Talks (usually have good captions)
+https://www.youtube.com/watch?v=8S0FDjFBj8o
+
+# Educational content
+https://www.youtube.com/watch?v=dQw4w9WgXcQ
+
+# You can also use just the video ID
+ts9ZvlkeWGs

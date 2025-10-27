@@ -1,0 +1,21 @@
+# YouTube Transcript Downloader Requirements
+#
+# Install with: pip install -r requirements.txt
+#
+# Note: This project primarily uses yt-dlp which should be installed
+# via your system package manager (brew, apt, etc.) or pip.
+
+# No additional Python packages required beyond standard library
+# All scripts use only built-in Python modules:
+# - re (regular expressions)
+# - os (file operations)
+# - sys (system functions)
+# - argparse (command-line parsing)
+# - subprocess (running yt-dlp)
+
+# Optional: If you prefer to install yt-dlp via pip
+# yt-dlp>=2023.10.13
+
+# Development dependencies (optional)
+# pytest>=7.0.0  # For running tests
+# black>=23.0.0  # For code formatting
